@@ -1,0 +1,16 @@
+# Titanic Dataset Preprocessing
+
+This script performs data cleaning and preprocessing on the Titanic dataset from Kaggle.
+
+### Steps Covered:
+- Handle missing values (Age, Embarked, Fare)
+- Encode categorical features (Sex, Embarked)
+- Scale numeric features (Age, Fare)
+- Drop unnecessary columns
+- Export cleaned dataset to `titanic_cleaned.csv`
+
+### How to Run:
+1. Place `train.csv` in the same directory.
+2. Run:
+   ```bash
+   python titanic_preprocessing.py
